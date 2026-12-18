@@ -1,1 +1,19 @@
+name: CI
 
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: smoke
+    runs-on: ubuntu-latest
+    steps:
+      - name: Smoke check
+        run: |
+          echo "github-replica-demo CI smoke test"
+          echo "ref: $GITHUB_REF"
+          echo "sha: $GITHUB_SHA"
