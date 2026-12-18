@@ -67,3 +67,7 @@ console.log(buildGreeting('GitHub 复刻'))
 
 ---
 *演示内容 · 2026*
+
+## 更新记录
+
+- 2026-12：补充页面复刻用的 README 更新说明。
